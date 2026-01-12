@@ -1,0 +1,119 @@
+/ (リポジトリ直下)
+├── index.html        # 1ページ目（ランキング）
+├── mononoke.html     # 2ページ目（もののけ姫）
+├── spirited.html     # 3ページ目（千と千尋の神隠し）
+├── cagliostro.html   # 4ページ目（カリオストロの城）
+├── style.css         # 共通スタイル
+/* 共通ナビゲーション */
+nav {
+  background-color: #2e5a3f; /* ジブリっぽい緑 */
+  padding: 10px;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ページごとのテーマカラー */
+body.index { background-color: #f5f0e6; color: #333; } /* ジブリ全般 */
+body.mononoke { background-color: #2f4f2f; color: #f0f0f0; } /* 森の緑 */
+body.spirited { background-color: #fff0d6; color: #333; } /* 湯屋の赤・金 */
+body.cagliostro { background-color: #e6eaf5; color: #222; } /* ヨーロッパ城の青灰 */
+
+h1, h2 { text-align: center; }
+.container { max-width: 800px; margin: auto; padding: 20px; }
+img { display: block; margin: 20px auto; max-width: 80%; border-radius: 8px; }
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>おすすめジブリ映画ランキング</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="index">
+  <nav>
+    <a href="index.html">ランキング</a>
+    <a href="mononoke.html">もののけ姫</a>
+    <a href="spirited.html">千と千尋</a>
+    <a href="cagliostro.html">カリオストロの城</a>
+  </nav>
+  <div class="container">
+    <h1>おすすめジブリ映画ランキング</h1>
+    <h2>1位 もののけ姫</h2>
+    <p>自然と人間の対立を壮大に描いた作品。森の神秘と人間の欲望が交錯する世界観に圧倒され、深い余韻が残ります。</p>
+    <h2>2位 千と千尋の神隠し</h2>
+    <p>不思議な世界で成長する少女の物語。幻想的な映像と心温まる人間ドラマが融合し、観る人を夢の中へ誘います。</p>
+    <h2>3位 ルパン三世 カリオストロの城</h2>
+    <p>宮崎駿監督の初長編。冒険とロマンが詰まった物語で、ルパンの優しさと勇気が際立ち、心躍る名作です。</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Studio_Ghibli_logo.svg" alt="ジブリロゴ">
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>もののけ姫の裏話</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="mononoke">
+  <nav>
+    <a href="index.html">ランキング</a>
+    <a href="mononoke.html">もののけ姫</a>
+    <a href="spirited.html">千と千尋</a>
+    <a href="cagliostro.html">カリオストロの城</a>
+  </nav>
+  <div class="container">
+    <h1>もののけ姫の歴史と裏話</h1>
+    <p>1997年公開。宮崎駿監督が構想に16年を費やした大作。自然と人間の共存をテーマに、当時のアニメ映画としては破格の制作費を投じました。サンとアシタカの関係は「敵でも味方でもない」という複雑な立場を象徴しています。</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Forest_in_Japan.jpg" alt="森の風景">
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>千と千尋の神隠しの裏話</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="spirited">
+  <nav>
+    <a href="index.html">ランキング</a>
+    <a href="mononoke.html">もののけ姫</a>
+    <a href="spirited.html">千と千尋</a>
+    <a href="cagliostro.html">カリオストロの城</a>
+  </nav>
+  <div class="container">
+    <h1>千と千尋の神隠しの歴史と裏話</h1>
+    <p>2001年公開。日本映画史上最大の興行収入を記録し、アカデミー賞長編アニメ賞を受賞。湯屋のモデルは江戸時代の温泉宿や台湾の九份とされ、異世界の不思議さを強調しています。</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Jiufen_Taiwan.jpg" alt="九份の街並み">
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>カリオストロの城の裏話</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cagliostro">
+  <nav>
+    <a href="index.html">ランキング</a>
+    <a href="mononoke.html">もののけ姫</a>
+    <a href="spirited.html">千と千尋</a>
+    <a href="cagliostro.html">カリオストロの城</a>
+  </nav>
+  <div class="container">
+    <h1>ルパン三世 カリオストロの城の歴史と裏話</h1>
+    <p>1979年公開。宮崎駿監督の初長編映画。ヨーロッパの古城を舞台にした冒険譚で、ルパンの人間味あふれる描写が高く評価されました。後のアニメ業界に大きな影響を与えた作品です。</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Mont_Saint-Michel_from_above.jpg" alt="ヨーロッパの城">
+  </div>
+</body>
+</html>
